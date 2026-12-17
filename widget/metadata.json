@@ -1,0 +1,13 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "local.swapscreens.button",
+        "Name": "Swap Screens Button",
+        "Description": "Swap all windows between two monitors",
+        "Icon": "document-swap",
+        "Category": "Windows and Tasks",
+        "License": "GPL-2.0-or-later",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

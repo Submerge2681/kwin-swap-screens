@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <g fill="none" stroke="#232629" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- back monitor, cut away where the front one covers it -->
+    <path d="M9 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h15a1 1 0 0 1 1 1v5"/>
+    <!-- front monitor with stand -->
+    <rect x="12" y="12" width="17" height="12" rx="1" fill="#232629" fill-opacity="0.25"/>
+    <path d="M20.500 24v4M16.500 29h8"/>
+    <!-- arrow to the front monitor -->
+    <path d="M23 4h1.500a2 2 0 0 1 2 2v3M23.700 6.500l2.800 2.800l2.800-2.800"/>
+    <!-- arrow to the back monitor -->
+    <path d="M9 26H7.500a2 2 0 0 1-2-2v-5M2.700 21.500l2.800-2.800l2.800 2.800"/>
+  </g>
+</svg>
